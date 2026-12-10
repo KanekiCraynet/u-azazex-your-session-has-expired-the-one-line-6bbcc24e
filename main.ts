@@ -5,7 +5,7 @@
 import { writeFileSync, mkdirSync } from "node:fs";
 
 const LINE =
-  "Your session has expired. Please log in again — everything you wrote since lunch has ascended to a better place and left no forwarding address.";
+  "Your session has expired. The login screen ate your work, licked its lips, and is asking for your password.";
 
 const out = process.argv[2] ?? "/output/entry.txt";
 const dir = out.slice(0, out.lastIndexOf("/"));
